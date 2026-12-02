@@ -1,0 +1,23 @@
+---
+title: "TITLE"
+author: Duoglyph
+date: DATE
+date-modified: DATE
+lang: en
+draft: true
+status: Draft
+categories: []
+tags: []
+---
+
+## Summary
+
+## Scope and status
+
+## Download
+
+Add a relative Markdown link to a reviewed PDF only after attaching the file. Do not include local filesystem paths.
+
+## Related research and code
+
+## Citation

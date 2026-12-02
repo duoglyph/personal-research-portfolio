@@ -1,0 +1,14 @@
+/_site/
+/.quarto/
+/.venv/
+/.private/
+/.DS_Store
+**/.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
+
+**/*.quarto_ipynb
+
+/_preview/

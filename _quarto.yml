@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "knowledge/**/*.qmd"
+    - "research/**/*.qmd"
+    - "software/**/*.qmd"
+    - "publications/**/*.qmd"
+    - "journal/**/*.qmd"
+    - "taste/**/*.qmd"
+    - "!**/_*.qmd"
+    - "!templates/**"
+  resources:
+    - assets/**
+website:
+  site-url: https://duoglyph.github.io/personal-research-portfolio/
+  draft-mode: gone
+  title: "Duoglyph — Research & Knowledge"
+  description: "Mathematics, statistics, computational science and industrial intelligence."
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    title: Duoglyph
+    background: light
+    left:
+      - {text: Home, href: index.qmd}
+      - {text: Knowledge, href: knowledge/index.qmd}
+      - {text: Research, href: research/index.qmd}
+      - {text: Software, href: software/index.qmd}
+      - {text: Publications, href: publications/index.qmd}
+      - {text: Journal, href: journal/index.qmd}
+      - {text: Taste, href: taste/index.qmd}
+      - {text: About, href: about.qmd}
+  page-footer: "Independent research · Evidence before claims"
+format:
+  html:
+    theme:
+      light: [cosmo, assets/styles/theme.scss]
+      dark: [darkly, assets/styles/theme.scss]
+    toc: true
+    code-copy: true
+    code-overflow: wrap
+    html-math-method: mathjax
+    lang: en
+    link-external-newwindow: true
+bibliography: bibliography/references.bib
+execute:
+  enabled: false

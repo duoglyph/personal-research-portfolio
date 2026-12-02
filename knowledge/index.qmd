@@ -1,0 +1,15 @@
+---
+title: Knowledge Library
+listing:
+  contents:
+    - "**/*.qmd"
+    - "!index.qmd"
+  sort: date desc
+  categories: true
+  filter-ui: true
+  sort-ui: true
+  fields: [title, description, date, categories]
+---
+No public knowledge articles yet.
+
+## Articles

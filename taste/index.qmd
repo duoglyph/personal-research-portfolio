@@ -1,0 +1,9 @@
+---
+title: Taste
+author: []
+toc: false
+---
+
+::: {.lead}
+Notes on objects, sounds, images, and things worth keeping.
+:::

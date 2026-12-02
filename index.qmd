@@ -1,0 +1,23 @@
+---
+title: ""
+toc: false
+---
+::: {.hero}
+::: {.eyebrow}
+{{< var name >}} · Research & Knowledge
+:::
+# Understanding Complex Systems.
+
+::: {.lead}
+Mathematics, Statistical Science, Physics and Computational Intelligence.
+:::
+
+:::
+
+## Research areas
+
+Mathematical & Statistical Science · Computational Science · Semiconductor Manufacturing · Complex Systems · Industrial Intelligence · Decision Science
+
+## Further information
+
+[Software](software/index.qmd) · [Publications](publications/index.qmd) · [About](about.qmd)

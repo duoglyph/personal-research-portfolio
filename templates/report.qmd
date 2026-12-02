@@ -1,0 +1,55 @@
+---
+title: "Research Report Title"
+author: Duoglyph
+subtitle: "Draft - not submitted"
+lang: en
+bibliography: ../bibliography/references.bib
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    papersize: a4
+    fontsize: 11pt
+    geometry: margin=25mm
+    mainfont: lmroman10-regular.otf
+    mainfontoptions:
+      - BoldFont=lmroman10-bold.otf
+      - ItalicFont=lmroman10-italic.otf
+      - BoldItalicFont=lmroman10-bolditalic.otf
+    number-sections: true
+    keep-tex: true
+execute:
+  enabled: false
+---
+
+## Scope
+
+Describe the question and the public-release boundary. This is an authoring template, not a completed report.
+
+## Mathematical formulation
+
+For centered observations $X\in\mathbb{R}^{n\times p}$ with $n>1$:
+
+$$
+S=\frac{1}{n-1}X^{\mathsf T}X.
+$$ {#eq-covariance}
+
+@eq-covariance is a standard background definition. For a classical reference, see @hotelling1933.
+
+## Method and reproducibility
+
+Document assumptions, data provenance, algorithm version and evaluation protocol.
+
+```python
+# Insert reviewed, reproducible code here.
+```
+
+## Results
+
+No experimental results provided.
+
+## Limitations
+
+State uncertainty, failure cases and what remains unverified.
+
+## References

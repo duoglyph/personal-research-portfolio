@@ -1,0 +1,11 @@
+---
+title: About
+---
+
+I'm Duoglyph, with a doctoral background in Materials and Chemical Engineering at Shandong University. My previous research focused on semiconductor crystal growth.
+
+My current interests include mathematics, statistics, computational science, complex systems, and industrial intelligence.
+
+This website documents my ongoing learning, independent research, and engineering practice.
+
+Beyond research, I occasionally write about art, culture, design, and everyday life.

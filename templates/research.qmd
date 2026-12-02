@@ -1,0 +1,29 @@
+---
+title: "TITLE"
+author: Duoglyph
+date: DATE
+date-modified: DATE
+lang: en
+draft: true
+status: Planned
+categories: []
+tags: []
+---
+
+**Research Proposal · Planned**
+
+## Abstract
+
+## Research questions
+
+## Hypotheses
+
+## Proposed approach
+
+## Evidence and results
+
+No results reported.
+
+## Limitations
+
+## Related work
