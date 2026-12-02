@@ -1,11 +1,9 @@
-name: Render and optionally deploy
+name: Deploy website
 on:
   workflow_dispatch:
-    inputs:
-      deploy:
-        description: "Publish to GitHub Pages (explicit owner choice)"
-        type: boolean
-        default: false
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pages.yml']
 permissions:
   contents: read
 jobs:
@@ -21,7 +19,6 @@ jobs:
         with:
           path: _site
   deploy:
-    if: ${{ inputs.deploy }}
     needs: build
     permissions:
       pages: write
